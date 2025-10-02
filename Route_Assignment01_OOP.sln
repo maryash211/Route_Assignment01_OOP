@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Route_Assignment01_OOP", "Route_Assignment01_OOP\Route_Assignment01_OOP.csproj", "{E41E1697-3E33-4106-BD1B-CF648B7695F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{4BF8115E-32AB-48E4-AD1D-DBDC798674EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E41E1697-3E33-4106-BD1B-CF648B7695F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E41E1697-3E33-4106-BD1B-CF648B7695F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E41E1697-3E33-4106-BD1B-CF648B7695F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E41E1697-3E33-4106-BD1B-CF648B7695F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4BF8115E-32AB-48E4-AD1D-DBDC798674EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BF8115E-32AB-48E4-AD1D-DBDC798674EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BF8115E-32AB-48E4-AD1D-DBDC798674EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BF8115E-32AB-48E4-AD1D-DBDC798674EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {857A54A8-FDF5-492C-82CC-CBE48834CF63}
+	EndGlobalSection
+EndGlobal
